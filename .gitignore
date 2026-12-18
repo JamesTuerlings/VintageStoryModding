@@ -1,0 +1,5 @@
+.idea/
+GameData/
+**/bin/
+**/obj/
+**/Releases/

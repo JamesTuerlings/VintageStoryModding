@@ -1,0 +1,24 @@
+{
+  "code": "moveable",
+  "blockmaterial": "stone",
+  "behaviors": [
+    {
+      "name": "vstutorial.moveable",
+      "properties": {
+        "distance": 2,
+        "pull": true
+      }
+    }
+  ],
+  "creativeinventory": {
+    "general": [ "*" ],
+    "examplemod": [ "*" ]
+  },
+  "textures": {
+    "all": { "base": "block/moving" }
+  },
+  "sounds": {
+    "place": "game:block/plant",
+    "break": "game:block/plant"
+  }
+}
