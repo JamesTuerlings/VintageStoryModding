@@ -1,0 +1,8 @@
+{
+  "type": "content",
+  "modid": "examplecontentmod",
+  "name": "Example Content Mode",
+  "authors": ["James"],
+  "description": "This is an example content mod.",
+  "version": "1.0.0"
+}
