@@ -1,0 +1,10 @@
+{
+  "type": "content",
+  "modid": "entitycreation",
+  "name": "VS Wiki Entity Part 1 Tutorial Mod",
+  "authors": [
+	"Nat @ Vintage Story Wiki"
+  ],
+  "description": "Entity Part 1 Tutorial Mod.",
+  "version": "1.0.0"
+}

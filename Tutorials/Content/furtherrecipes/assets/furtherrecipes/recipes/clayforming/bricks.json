@@ -1,0 +1,16 @@
+{
+  "ingredient": {
+    "type": "item",
+    "code": "game:clay-*",
+    "name": "type",
+    "allowedVariants": [ "blue", "fire", "red" ]
+  },
+  
+  
+  
+  "output": {
+    "type": "item",
+    "code": "game:rawbrick-{type}",
+    "stacksize": 12
+  }
+}

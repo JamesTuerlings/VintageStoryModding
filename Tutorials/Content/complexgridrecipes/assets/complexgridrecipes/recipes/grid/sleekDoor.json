@@ -1,0 +1,15 @@
+{
+	"ingredientPattern": "D",
+	"width": 1,
+	"height": 1,	
+	"ingredients": {
+		"D": {
+			"type": "block",
+			"code": "game:door-solid-oak"
+		}
+	},
+	"output": {
+		"type": "block",
+		"code": "game:door-sleek-windowed-oak"
+	}
+}
