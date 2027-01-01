@@ -1,0 +1,19 @@
+{
+  "code": "simplegoldblock",
+  "creativeinventory": {
+    "general": ["*"]
+  },
+  "drawtype": "cube",
+  "texture": {
+    "base": "block/shinygoldtexture"
+  },
+  "blockmaterial": "stone",
+  "resistance": 3.5,
+  "sounds": {
+    "place": "game:block/anvil",
+    "walk": "game:walk/stone",
+    "hit": "game:block/anvil",
+    "break": "game:block/anvil"
+  },
+  "requiredminingtier": 3
+}

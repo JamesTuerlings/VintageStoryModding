@@ -1,0 +1,27 @@
+{
+  "code": "gildedsilverblock",
+  "creativeinventory": {
+    "general": ["*"]
+  },
+  "drawtype": "cube",
+  "textures": {
+    "verticals": {
+      "base": "block/shinygoldtexture"
+    },
+    "horizontals": {
+      "base": "block/shinysilvertexture",
+      "alternates": [
+        { "base": "block/shinysilvertexture" }
+      ]
+    }
+  },
+  "blockmaterial": "stone",
+  "resistance": 10,
+  "sounds": {
+    "place": "game:block/anvil",
+    "walk": "game:walk/stone",
+    "hit": "game:block/anvil",
+    "break": "game:block/anvil"
+  },
+  "requiredminingtier": 3
+}

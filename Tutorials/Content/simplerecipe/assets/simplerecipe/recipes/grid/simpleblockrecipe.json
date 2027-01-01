@@ -1,0 +1,21 @@
+{
+  "ingredientPattern": "_H_,GGG,GGG",
+  "width": 3,
+  "height": 3,
+  "shapeless": true,
+  "ingredients": {
+    "H": {
+        "type": "item",
+        "code": "game:hammer-*",
+        "isTool" : true
+    },
+    "G": {
+        "type": "item",
+        "code": "game:metalbit-gold"
+    }
+  },
+  "output": {
+    "type": "block",
+    "code": "simpleblock:simplegoldblock"
+  }
+}

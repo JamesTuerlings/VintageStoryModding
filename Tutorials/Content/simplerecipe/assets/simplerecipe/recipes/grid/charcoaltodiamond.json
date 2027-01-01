@@ -1,0 +1,19 @@
+{
+  "ingredientPattern": "W,C",
+  "width": "1",
+  "height": "2",
+  "ingredients": {
+    "W": {
+        "type": "item",
+        "code": "simpleitem:simplewand"
+    },
+    "C": {
+        "type": "item",
+        "code": "game:charcoal"
+    }
+  },
+  "output": {
+    "type": "item",
+    "code": "game:gem-diamond-rough"
+  }
+}
